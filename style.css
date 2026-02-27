@@ -1,0 +1,41 @@
+body{
+    background-color: rgb(255, 209, 232);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column; /* mantém título em cima */
+    justify-content: center; /* centraliza vertical */
+    align-items: center;     /* centraliza horizontal */
+    height: 100vh;           /* ocupa a tela inteira */
+    margin: 0;
+}
+
+h1{
+    font-size: 60px;
+    color: rgb(211, 24, 133);
+}
+
+table{
+    background-color: white;
+    color: rgb(211, 24, 133);;
+    align-items: center;
+    text-align: center;
+    margin: 40px auto; /* centraliza a tabela */
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+th, td{
+    padding: 15px 25px; /* aumenta o espaço interno */
+}
+
+td{
+    font-size: 25px;
+}
+
+.subtitle{
+    font-size: 30px;
+}
